@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "241260566200",
+    "project_id": "daily-habit-tracker-8d2fb",
+    "storage_bucket": "daily-habit-tracker-8d2fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241260566200:android:0243fc38584e6bce57c64d",
+        "android_client_info": {
+          "package_name": "com.dharshini.daily_habit_tracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-rSXMC5-wVrYy7uID9hFhjE4wEC0tMX0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
